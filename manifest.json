@@ -1,0 +1,52 @@
+{
+  "assets": [
+    {
+      "name": "V-14 Assault Rifle",
+      "file": "01_V14_Assault_Rifle.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "K-9 Submachine Gun",
+      "file": "02_K9_Submachine_Gun.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "M-7 Assault Rifle",
+      "file": "03_M7_Assault_Rifle.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "SR-8 Sniper Rifle",
+      "file": "04_SR8_Sniper_Rifle.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "B-12 Shotgun",
+      "file": "05_B12_Shotgun.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "R-60 Light Machine Gun",
+      "file": "06_R60_Light_Machine_Gun.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "D-44 Pistol",
+      "file": "07_D44_Pistol.glb",
+      "format": "glb",
+      "static": true
+    },
+    {
+      "name": "MK-21 Marksman Rifle",
+      "file": "08_MK21_Marksman_Rifle.glb",
+      "format": "glb",
+      "static": true
+    }
+  ]
+}
